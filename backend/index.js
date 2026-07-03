@@ -13,7 +13,7 @@ const tripRoutes = require('./routes/trip.routes')
 app.use('/trip', tripRoutes) // http://localhost:3001/trip --> POST/GET/GET by ID
 
 app.get('/hello', (req,res)=>{
-    res.send('Hello World!')
+    res.send('Hello World from backend 1!')
 })
 
 app.listen(PORT, ()=>{
