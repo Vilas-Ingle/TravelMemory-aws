@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="arjW0F1bRVuD5RZjvD5q">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="EC2 Instance 1&lt;div&gt;Ubuntu 24.04&lt;/div&gt;&lt;div&gt;React + Nginx&lt;/div&gt;&lt;div&gt;Node.js Backend&lt;/div&gt;&lt;div&gt;Port 3001&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="153" x="217" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AWS Application Load Balancer&lt;div&gt;(HTTP : 80)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="320" x="254" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MongoDB Atlas&lt;div&gt;TravelMemory Database&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="146" x="354" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-7" edge="1" parent="1" source="EdF6QfbwIQhaXiTcroG4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="EdF6QfbwIQhaXiTcroG4-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="439" y="50" />
+              <mxPoint x="439" y="50" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Internet&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="410" as="geometry" />
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="EC2 Instance 2&lt;div&gt;Ubuntu 24.04&lt;/div&gt;&lt;div&gt;React + Nginx&lt;/div&gt;&lt;div&gt;Node.js Backend&lt;/div&gt;&lt;div&gt;Port 3001&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="153" x="510" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-25" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.2;entryY=1.033;entryDx=0;entryDy=0;entryPerimeter=0;" target="EdF6QfbwIQhaXiTcroG4-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="318" y="230" as="sourcePoint" />
+            <mxPoint x="440" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-27" edge="1" parent="1" source="EdF6QfbwIQhaXiTcroG4-18" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.894;entryY=1.017;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.203;exitY=-0.04;exitDx=0;exitDy=0;exitPerimeter=0;" target="EdF6QfbwIQhaXiTcroG4-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="240" as="sourcePoint" />
+            <mxPoint x="440" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-28" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.438;entryY=0.99;entryDx=0;entryDy=0;entryPerimeter=0;" target="EdF6QfbwIQhaXiTcroG4-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="284" y="410" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-29" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.556;entryY=0.99;entryDx=0;entryDy=0;entryPerimeter=0;" target="EdF6QfbwIQhaXiTcroG4-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="595" y="410" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-30" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="430" y="410" />
+            </Array>
+            <mxPoint x="280" y="410" as="sourcePoint" />
+            <mxPoint x="590" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="EdF6QfbwIQhaXiTcroG4-31" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="410" as="sourcePoint" />
+            <mxPoint x="440" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
